@@ -58,36 +58,11 @@ bat.h/.cpp   → Bat (player paddle) control
 
 ---
 
-## ▶️ How to Run
-
-1. Install SFML
-2. Compile the project:
-
-   ```bash
-   g++ pong.cpp ball.cpp bat.cpp -o pong -lsfml-graphics -lsfml-window -lsfml-system
-   ```
-3. Run:
-
-   ```bash
-   ./pong
-   ```
-
----
-
 ## 📸 Gameplay Flow
 
 ```
 Start → Move Bat → Ball Bounces → Score ↑ → Miss Ball → Lives ↓ → Game Over
 ```
-
----
-
-## 🚀 Future Improvements
-
-* Add sound effects 🎵
-* Add levels / increasing speed
-* Add AI opponent 🤖
-* Add menu screen
 
 ---
 
@@ -100,8 +75,3 @@ This project demonstrates:
 * Collision detection
 * Real-time rendering using SFML
 
----
-
-## 👨‍💻 Author
-
-Your Name
